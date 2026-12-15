@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25236779.svg)](https://doi.org/10.5281/zenodo.25236779)
+
 # Thesis Code Repository: Extreme Oil Shocks and Bank Dependence
 
 This repository contains the Python notebooks, figures, results, and replication materials for the **MBA thesis**:
