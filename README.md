@@ -1,6 +1,6 @@
 # Thesis Code Repository: Extreme Oil Shocks and Bank Dependence
 
-This repository contains the Python notebooks, figures, results, and replication materials for the master's thesis:
+This repository contains the Python notebooks, figures, results, and replication materials for the **MBA thesis**:
 
 **The Impact of Extreme Oil Shocks on the Dependence of Large European Banks: The Role of Geopolitical Tensions, Persistence, and Comparison with Other Commodities**
 
