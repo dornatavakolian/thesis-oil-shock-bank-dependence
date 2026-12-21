@@ -1,0 +1,21 @@
+ticker,bank,country,delta_UP,delta_DOWN,size_z_proxy
+BNP.PA,BNP Paribas,France,0.0635,0.2121,0.4217
+GLE.PA,Societe Generale,France,0.0663,0.2156,0.1981
+ACA.PA,Credit Agricole,France,-0.1525,0.5318,-0.713
+DBK.DE,Deutsche Bank,Germany,0.0914,0.1039,0.7372
+CBK.DE,Commerzbank,Germany,0.0259,0.2619,-0.0442
+SAN.MC,Santander,Spain,0.0687,0.0676,1.2018
+BBVA.MC,BBVA,Spain,0.2033,0.0354,0.6782
+CABK.MC,CaixaBank,Spain,0.3937,0.4384,-1.0862
+BKT.MC,Bankinter,Spain,0.2245,0.265,-2.1931
+ISP.MI,Intesa Sanpaolo,Italy,0.0752,0.3517,0.568
+UCG.MI,UniCredit,Italy,0.0783,0.2528,1.1667
+INGA.AS,ING,Netherlands,0.1085,0.0302,0.3462
+HSBA.L,HSBC,UK,0.4484,0.6183,1.1074
+BARC.L,Barclays,UK,0.3091,0.3692,0.6256
+LLOY.L,Lloyds,UK,0.2553,-0.376,0.414
+NWG.L,NatWest,UK,0.4611,0.2882,0.1168
+UBSG.SW,UBS,Switzerland,0.4191,0.3839,0.8474
+DANSKE.CO,Danske Bank,Denmark,0.2629,0.0191,-1.3731
+NDA-FI.HE,Nordea,Finland,0.3374,0.1161,-1.6925
+KBC.BR,KBC,Belgium,0.3067,0.1391,-1.3272

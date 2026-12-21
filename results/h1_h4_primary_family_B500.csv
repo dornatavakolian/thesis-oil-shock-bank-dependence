@@ -1,0 +1,11 @@
+statistic,estimate,boot_SE,CI95_low,CI95_high,p_raw,p_holm_primary_family,note
+baseline beta (mean r_i coefficient),0.5969,0.0141,0.5694,0.6269,0.004,,baseline slope on normal days
+H1 delta UP,0.2023,0.0479,0.1143,0.3052,0.004,0.02,primary
+H1 delta DOWN,0.2162,0.0586,0.1165,0.3605,0.008,0.0319,primary
+H2 DOWN minus UP,0.0138,0.0749,-0.1262,0.1741,0.6667,1.0,primary
+H3 extra delta DOWN when Geo=1,-0.0299,0.1629,-0.3564,0.2925,0.8657,1.0,primary
+H4 size slope DOWN (per 1 SD),0.004,0.0419,-0.113,0.0512,0.6148,1.0,primary; size is a liquidity proxy
+H4 size slope UP (per 1 SD),-0.0222,0.0297,-0.0945,0.0214,0.2076,,descriptive
+H3 extra delta UP when Geo=1,0.287,0.1241,-0.0103,0.4724,0.0679,,"descriptive, not primary"
+"euro minus non-euro, UP (exploratory)",-0.2243,0.0812,-0.3906,-0.0807,0.004,,EXPLORATORY: not confirmed in the independent hold-out sample (notebook 02)
+"euro minus non-euro, DOWN (exploratory)",-0.0014,0.1351,-0.2542,0.2553,0.994,,exploratory

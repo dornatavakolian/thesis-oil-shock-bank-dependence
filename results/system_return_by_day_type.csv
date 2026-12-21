@@ -1,0 +1,4 @@
+day_type,mean_system_return_pct,sd_pct,days
+UP shock days,0.297,3.051,51
+DOWN shock days,-1.82,3.765,51
+other days,0.026,1.934,4914
