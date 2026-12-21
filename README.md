@@ -57,5 +57,5 @@ Code: MIT (see `LICENSE`). Please cite the thesis (see `CITATION.cff`). A tagged
 
 ## Repository link and citation
 https://github.com/dornatavakolian/thesis-oil-shock-bank-dependence  
-DOI: https://doi.org/10.5281/zenodo.25236779  
+DOI: https://doi.org/10.5281/zenodo.25474984  
 Author: Dorna Tavakolian (MIT license). See `CITATION.cff`.
