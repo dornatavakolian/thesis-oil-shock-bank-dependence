@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25236779.svg)](https://doi.org/10.5281/zenodo.25236779)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25474984.svg)](https://doi.org/10.5281/zenodo.25474984)
 
 # The Effect of Extreme Oil Shocks on the Dependence of Large European Banks
 
